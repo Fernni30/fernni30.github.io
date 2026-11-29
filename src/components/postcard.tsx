@@ -10,7 +10,7 @@ const VARIANTS = [
     sub: 'text-muted',
     tag: 'text-accent-tag',
     tape: 'rotate-[4.5deg]',
-    cover: 'h-44 md:h-80 bg-cover-slate text-fg',
+    cover: 'h-40 md:h-[180px] bg-cover-slate text-fg',
   },
   {
     card: 'bg-surface-soft rotate-[1.5deg]',
