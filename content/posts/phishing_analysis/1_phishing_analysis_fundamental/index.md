@@ -1,6 +1,6 @@
 ---
 slug: tryhackme-phishing-analysis-fundamental
-title: tryhackme SOC Phishing Analysis Fundamental
+title: <tryhackme> Phishing Analysis Fundamental
 description: tryhackme Phishing Analysis Fundamental 문제 풀이
 date: 2026-11-29
 tags:

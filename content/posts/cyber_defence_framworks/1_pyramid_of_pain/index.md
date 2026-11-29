@@ -1,6 +1,6 @@
 ---
 slug: tryhackme-pyramid-of-pain
-title: tryhackme SOC Pyramid of Pain
+title: <tryhackme> Pyramid of Pain
 description: tryhackme Pyramid of Pain 문제 풀이
 date: 2026-11-27
 tags:

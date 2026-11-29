@@ -1,14 +1,9 @@
 ---
 slug: tryhackme-mitre
-
-title: tryhackme SOC MITRE
-
+title: <tryhackme> MITRE
 description: tryhackme MITRE 문제 풀이
-
 date: 2026-11-27
-
 tags: ['soc', 'tryhackme', 'MITRE']
-
 cover: 'MITRE'
 ---
 

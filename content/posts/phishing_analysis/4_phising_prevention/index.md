@@ -1,6 +1,6 @@
 ---
 slug: tryhackme-phishing-prevention
-title: tryhackme SOC Phishing Prevention
+title: <tryhackme> Phishing Prevention
 description: tryhackme Phishing Prevention 문제 풀이
 date: 2026-11-29
 tags:
