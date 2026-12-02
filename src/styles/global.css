@@ -13,6 +13,31 @@
   }
 }
 
+/* 태그 호버 시 형광펜처럼 밑줄이 왼쪽에서 오른쪽으로 그어집니다. */
+@layer components {
+  .tag-underline {
+    background-image: linear-gradient(
+      color-mix(in srgb, currentColor 35%, transparent),
+      color-mix(in srgb, currentColor 35%, transparent)
+    );
+    background-repeat: no-repeat;
+    background-position: 0 100%;
+    background-size: 0% 42%;
+    box-decoration-break: clone;
+    -webkit-box-decoration-break: clone;
+    transition: background-size 0.3s ease;
+  }
+  .tag-underline:hover,
+  .tag-underline:focus-visible {
+    background-size: 100% 42%;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .tag-underline {
+      transition: none;
+    }
+  }
+}
+
 /* 마크다운 본문 */
 @layer components {
   .prose-post {
