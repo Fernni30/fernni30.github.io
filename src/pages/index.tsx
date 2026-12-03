@@ -1,11 +1,14 @@
 import * as React from 'react';
-import { graphql, Link, type HeadFC, type PageProps } from 'gatsby';
+
+import { graphql, type HeadFC, type PageProps } from 'gatsby';
 
 import Layout from '../components/layout';
 import Seo from '../components/seo';
-import Constellation, { type StarGroup } from '../components/constellation';
+
+import Space from '../components/space';
 
 import type { PostMeta } from '../types';
+import type { StarGroup } from '../components/space/type';
 
 type Node = {
   parent: { relativeDirectory: string };
@@ -50,30 +53,10 @@ const toGroups = (nodes: Node[]): StarGroup[] => {
   });
 };
 
-const heading = (
-  <header className="flex flex-col items-start gap-1">
-    <p className="hidden font-hand text-xl font-bold text-muted md:block">
-      오늘의 기록, 차곡차곡
-    </p>
-    <h1 className="text-[28px] leading-tight text-accent md:text-[44px]">
-      #Constellation
-    </h1>
-    <p className="hidden text-sm text-muted md:block">
-      글 하나가 별 하나, 같은 주제끼리 별자리로 이어져요
-    </p>
-    <Link
-      to="/tech"
-      className="inline-flex min-h-11 items-center text-sm underline"
-    >
-      전체 글 목록 보기
-    </Link>
-  </header>
-);
-
 const HomePage = ({ data, location }: PageProps<Data>) => (
   <Layout pathname={location.pathname}>
     <main className="flex flex-1 flex-col">
-      <Constellation groups={toGroups(data.allMarkdownRemark.nodes)} />
+      <Space groups={toGroups(data.allMarkdownRemark.nodes)} />
     </main>
   </Layout>
 );
