@@ -1,5 +1,7 @@
 ---
 slug: tryhackme-the-greenholt-phish
+x: 350
+y: 50
 title: <tryhackme> The greenholt Phish
 description: tryhackme The greenholt Phish 문제 풀이
 date: 2026-12-02

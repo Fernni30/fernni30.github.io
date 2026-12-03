@@ -6,7 +6,7 @@ import Star from './star';
 
 const MENU: { label: string; to: string }[] = [
   { label: 'Home', to: '/' },
-  { label: 'Posts', to: '/posts' },
+  { label: 'Posts', to: '/posts/' },
 ];
 
 const item = 'flex min-h-11 items-center rounded-full px-[18px] text-[17px]';
@@ -15,7 +15,7 @@ const Header = ({ pathname }: { pathname: string }) => {
   const [open, setOpen] = React.useState(false);
 
   return (
-    <header className="mx-auto flex max-w-page flex-wrap items-center justify-between gap-4 p-5 md:px-12 md:py-7">
+    <header className="mx-auto w-full flex max-w-page flex-wrap items-center justify-between gap-4 p-5 md:px-12 md:py-7">
       <Link
         to="/"
         aria-label="홈"

@@ -1,5 +1,7 @@
 ---
 slug: tryhackme-phishing-prevention
+x: 240
+y: -50
 title: <tryhackme> Phishing Prevention
 description: tryhackme Phishing Prevention 문제 풀이
 date: 2026-11-29

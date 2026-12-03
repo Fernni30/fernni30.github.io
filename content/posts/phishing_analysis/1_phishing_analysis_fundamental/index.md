@@ -1,5 +1,7 @@
 ---
 slug: tryhackme-phishing-analysis-fundamental
+x: -90
+y: 40
 title: <tryhackme> Phishing Analysis Fundamental
 description: tryhackme Phishing Analysis Fundamental 문제 풀이
 date: 2026-11-29

@@ -1,5 +1,7 @@
 ---
 slug: tryhackme-pyramid-of-pain
+x: -460
+y: 40
 title: <tryhackme> Pyramid of Pain
 description: tryhackme Pyramid of Pain 문제 풀이
 date: 2026-11-27

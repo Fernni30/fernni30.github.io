@@ -1,5 +1,7 @@
 ---
 slug: tryhackme-phishing-Analysis-Tool
+x: 130
+y: 90
 title: <tryhackme> Phishing Analysis Tool
 description: tryhackme Phishing Analysis Tool 문제 풀이
 date: 2026-11-29

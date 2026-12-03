@@ -1,5 +1,7 @@
 ---
 slug: tryhackme-phishing-Email-In-Action
+x: 20
+y: -70
 title: <tryhackme> Phishing Email in Action
 description: tryhackme Phishing Email in Action 문제 풀이
 date: 2026-11-29

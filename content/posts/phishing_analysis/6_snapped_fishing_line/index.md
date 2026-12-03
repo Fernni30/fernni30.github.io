@@ -1,5 +1,7 @@
 ---
 slug: tryhackme-snapped-fishing-line
+x: 460
+y: -90
 title: <tryhackme> Snapped Fishing Line
 description: tryhackme Snapped Fishing Line 문제 풀이
 date: 2026-12-02
