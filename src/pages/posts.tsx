@@ -96,8 +96,9 @@ const IndexPage = ({ data, location }: PageProps<Data>) => {
               <p className="font-hand text-[22px] font-bold text-muted">
                 오늘의 기록, 차곡차곡
               </p>
-              <h1 className="text-[64px] leading-tight text-accent md:text-[120px]">
-                #Tech
+
+              <h1 className="text-[28px] leading-tight text-accent md:text-[44px] mb-3">
+                #Posts
               </h1>
               <div className="flex flex-wrap items-center gap-x-3 gap-y-3 self-stretch">
                 <button

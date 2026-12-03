@@ -9,7 +9,7 @@ const SpaceMapTitle = () => {
         오늘의 기록, 차곡차곡
       </p>
       <h1 className="text-[28px] leading-tight text-accent md:text-[44px]">
-        #Constellation
+        #Home
       </h1>
       <p className="hidden text-sm text-muted md:block">
         글 하나가 별 하나, 같은 주제끼리 별자리로 이어져요
