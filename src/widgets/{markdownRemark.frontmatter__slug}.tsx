@@ -1,19 +1,18 @@
 import * as React from 'react';
 import { graphql, Link, type HeadFC, type PageProps } from 'gatsby';
 
-import Layout from '../../components/layout';
-import Seo from '../../components/seo';
-
-import type { PostMeta } from '../../types';
-import Comments from '../../components/comments';
+import Layout from '../components/layout';
+import Comments from '../components/comments';
+import Seo from '../components/seo';
+import type { PostMeta } from '../types';
 
 type Data = { markdownRemark: { html: string; frontmatter: PostMeta } };
 
-const PostPage = ({ data }: PageProps<Data>) => {
+const PostPage = ({ data, location }: PageProps<Data>) => {
   const { html, frontmatter: post } = data.markdownRemark;
 
   return (
-    <Layout>
+    <Layout pathname={location.pathname}>
       <main className="mx-auto max-w-3xl px-6 pb-20 pt-8">
         <article>
           <header className="mb-10 flex flex-col gap-3 border-b border-surface-raised pb-8">

@@ -1,17 +1,17 @@
 import * as React from 'react';
+
 import { Link } from 'gatsby';
+
 import Star from './star';
 
-const MENU: { label: string; to?: string }[] = [
-  { label: 'Tech', to: '/' },
-  { label: 'Diary' },
-  { label: 'Project' },
-  { label: 'About' },
+const MENU: { label: string; to: string }[] = [
+  { label: 'Home', to: '/' },
+  { label: 'Posts', to: '/posts' },
 ];
 
 const item = 'flex min-h-11 items-center rounded-full px-[18px] text-[17px]';
 
-const Header = () => {
+const Header = ({ pathname }: { pathname: string }) => {
   const [open, setOpen] = React.useState(false);
 
   return (
@@ -51,26 +51,15 @@ const Header = () => {
         id="site-menu"
         className={`${open ? 'flex' : 'hidden'} w-full flex-col gap-1 rounded-3xl bg-surface p-1.5 md:flex md:w-auto md:flex-row md:rounded-full`}
       >
-        {MENU.map(({ label, to }) =>
-          to ? (
-            <Link
-              key={label}
-              to={to}
-              className={`${item} bg-accent-strong text-white`}
-            >
-              {label}
-            </Link>
-          ) : (
-            <span
-              key={label}
-              aria-disabled="true"
-              title="준비 중"
-              className={`${item} text-muted`}
-            >
-              {label}
-            </span>
-          ),
-        )}
+        {MENU.map(({ label, to }) => (
+          <Link
+            key={label}
+            to={to}
+            className={`${item} ${to === pathname ? 'bg-accent-strong text-white' : 'text-fg'}`}
+          >
+            {label}
+          </Link>
+        ))}
       </nav>
     </header>
   );

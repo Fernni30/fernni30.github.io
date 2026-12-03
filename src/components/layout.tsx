@@ -1,9 +1,14 @@
 import * as React from 'react';
 import Header from './header';
 
-const Layout = ({ children }: { children: React.ReactNode }) => (
+interface LayoutProps {
+  pathname: string;
+  children: React.ReactNode;
+}
+
+const Layout = ({ pathname, children }: LayoutProps) => (
   <div className="min-h-screen overflow-x-hidden">
-    <Header />
+    <Header pathname={pathname} />
     {children}
   </div>
 );
