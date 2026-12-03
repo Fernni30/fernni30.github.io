@@ -2,7 +2,7 @@
 slug: tryhackme-snapped-fishing-line
 title: <tryhackme> Snapped Fishing Line
 description: tryhackme Snapped Fishing Line 문제 풀이
-date: 2026-12-2
+date: 2026-12-02
 tags:
   - soc
   - tryhackme

@@ -2,7 +2,7 @@
 slug: tryhackme-the-greenholt-phish
 title: <tryhackme> The greenholt Phish
 description: tryhackme The greenholt Phish 문제 풀이
-date: 2026-12-2
+date: 2026-12-02
 tags:
   - soc
   - tryhackme
