@@ -5,6 +5,7 @@ import Layout from '../../components/layout';
 import Seo from '../../components/seo';
 
 import type { PostMeta } from '../../types';
+import Comments from '../../components/comments';
 
 type Data = { markdownRemark: { html: string; frontmatter: PostMeta } };
 
@@ -45,6 +46,8 @@ const PostPage = ({ data }: PageProps<Data>) => {
         >
           ← 목록으로
         </Link>
+
+        <Comments key={post.slug} />
       </main>
     </Layout>
   );
