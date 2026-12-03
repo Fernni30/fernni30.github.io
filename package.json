@@ -7,6 +7,7 @@
     "build": "gatsby build",
     "serve": "gatsby serve",
     "clean": "gatsby clean",
+    "start": "gatsby clean && gatsby develop",
     "typecheck": "tsc --noEmit"
   },
   "engines": {
