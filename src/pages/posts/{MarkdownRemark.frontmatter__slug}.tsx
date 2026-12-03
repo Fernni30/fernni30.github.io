@@ -1,10 +1,12 @@
 import * as React from 'react';
+
 import { graphql, Link, type HeadFC, type PageProps } from 'gatsby';
 
-import Layout from '../components/layout';
-import Comments from '../components/comments';
-import Seo from '../components/seo';
-import type { PostMeta } from '../types';
+import Layout from '../../components/layout';
+import Comments from '../../components/comments';
+import Seo from '../../components/seo';
+
+import type { PostMeta } from '../../types';
 
 type Data = { markdownRemark: { html: string; frontmatter: PostMeta } };
 
@@ -33,7 +35,7 @@ const PostPage = ({ data, location }: PageProps<Data>) => {
               ))}
             </ul>
           </header>
-          {/* 직접 작성한 마크다운을 변환한 HTML입니다. */}
+
           <div
             className="prose-post"
             dangerouslySetInnerHTML={{ __html: html }}
